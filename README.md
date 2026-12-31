@@ -9,7 +9,7 @@ repositories {
 }
 
 dependencies {
-    implementation 'com.github.Lodestones:Name-Tag-Standalone-API:1.5.0'
+    implementation 'com.github.Lodestones:Name-Tag-Standalone-API:v1.5.0'
 }
 
 shadowJar {
