@@ -1,4 +1,6 @@
 plugins {
+    // JitPack runs assemble before publishing.
+    id 'base'
     id 'maven-publish'
 }
 
