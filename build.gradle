@@ -1,0 +1,16 @@
+plugins {
+    id 'maven-publish'
+}
+
+group = 'gg.lode'
+version = '1.5.0'
+
+// The source lives in the private Name-Tag repo. This one only publishes the jar it builds.
+publishing {
+    publications {
+        standaloneApi(MavenPublication) {
+            artifactId = 'Name-Tag-Standalone-API'
+            artifact file('libs/Name-Tag-Standalone-API.jar')
+        }
+    }
+}
